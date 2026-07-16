@@ -23,7 +23,7 @@
 ```bash
 $ cat about_me.txt
 
-[+] Name         : Your Name
+[+] Name         : Rajesh Kapoor
 [+] Focus        : Cybersecurity | Ethical Hacking | Network Security
 [+] Currently    : Learning offensive & defensive security fundamentals
 [+] Goal         : Land my first SOC / Pentest role
@@ -68,54 +68,29 @@ $ cat about_me.txt
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,100:00FFF7&height=3&width=1000" alt="divider"/>
 
-## `> ls -la featured_projects/`
+## `> tail -f recent_activity.log`
 
-<table align="center">
-<tr>
-<td width="50%">
+<!--START_SECTION:activity-->
+<!-- This section auto-fills with your last 5 GitHub actions (pushes, PRs, issues) once the workflow below runs. -->
+1. 🔨 Recent activity will appear here automatically
+2. 🚀 Powered by a GitHub Action — see setup note below
+3. ⭐ No manual editing needed once it's wired up
+<!--END_SECTION:activity-->
 
-### 🔐 Project One
-Short description of what it does — e.g. a network scanner, vuln scanner, or CTF writeup repo.
+> **Setup note:** this block updates itself from your real push/PR/issue activity. Grab the workflow file below, drop it into `.github/workflows/` on your `rajesh87521/rajesh87521` profile repo, and it'll refresh on a schedule — so "featured" content always reflects what you *actually* worked on last, no manual editing required.
 
-`Python` `Nmap` `Networking`
+<br>
 
-[**View Repo →**](https://github.com/YOUR-USERNAME/project-one)
+## `> git log --oneline --graph` <sup>(pinned repos)</sup>
 
-</td>
-<td width="50%">
+<div align="center">
 
-### 🛡️ Project Two
-Short description — e.g. a home-lab SOC setup, log analysis tool, or phishing simulation.
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rajesh87521&repo=rajesh87521&theme=dark&hide_border=true&bg_color=0A0E27&title_color=00FFF7&icon_color=00FFF7&text_color=6EF9FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rajesh87521&repo=rajesh23&theme=dark&hide_border=true&bg_color=0A0E27&title_color=00FFF7&icon_color=00FFF7&text_color=6EF9FF" width="48%"/>
 
-`Bash` `SIEM` `Detection`
+</div>
 
-[**View Repo →**](https://github.com/YOUR-USERNAME/project-two)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🕵️ Project Three
-Short description — e.g. CTF writeups repository (HTB/THM machines solved).
-
-`CTF` `Exploitation` `Writeups`
-
-[**View Repo →**](https://github.com/YOUR-USERNAME/ctf-writeups)
-
-</td>
-<td width="50%">
-
-### ⚙️ Project Four
-Short description — e.g. a custom recon automation script.
-
-`Automation` `Recon` `OSINT`
-
-[**View Repo →**](https://github.com/YOUR-USERNAME/project-four)
-
-</td>
-</tr>
-</table>
+> These pull live star/fork/language data for your current repos. As you push new projects, replace `repo=` values above (or add more `<img>` lines the same way) — GitHub doesn't support a fully dynamic "top repos" pin without an Action, but the activity feed above already tracks everything you push in real time.
 
 <br>
 
@@ -125,14 +100,62 @@ Short description — e.g. a custom recon automation script.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0A0E27&title_color=00FFF7&icon_color=00FFF7&text_color=6EF9FF&ring_color=00FFF7" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=dark&hide_border=true&bg_color=0A0E27&title_color=00FFF7&text_color=6EF9FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rajesh87521&show_icons=true&theme=dark&hide_border=true&bg_color=0A0E27&title_color=00FFF7&icon_color=00FFF7&text_color=6EF9FF&ring_color=00FFF7" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajesh87521&layout=compact&theme=dark&hide_border=true&bg_color=0A0E27&title_color=00FFF7&text_color=6EF9FF" width="48%"/>
 
-<img src="https://streak-stats.demolab.com/?user=YOUR-USERNAME&theme=dark&hide_border=true&background=0A0E27&ring=00FFF7&fire=00FFF7&currStreakLabel=00FFF7&sideLabels=6EF9FF&dates=6EF9FF" width="60%"/>
+<img src="https://streak-stats.demolab.com/?user=rajesh87521&theme=dark&hide_border=true&background=0A0E27&ring=00FFF7&fire=00FFF7&currStreakLabel=00FFF7&sideLabels=6EF9FF&dates=6EF9FF" width="60%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=react-dark&bg_color=0A0E27&color=00FFF7&line=00FFF7&point=ffffff&hide_border=true" width="90%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajesh87521&theme=react-dark&bg_color=0A0E27&color=00FFF7&line=00FFF7&point=ffffff&hide_border=true" width="90%"/>
 
 </div>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,100:00FFF7&height=3&width=1000" alt="divider"/>
+
+## `> man git-basics`
+
+<div align="center">
+
+```
+┌─[rajesh@kali]─[~/repo]
+└──╼ $ git status
+     On branch main — quick reference below ↓
+```
+
+</div>
+
+```bash
+# --- SETUP ---
+git init                        # start a new local repo
+git clone <url>                 # copy a remote repo locally
+
+# --- DAILY DRIVER ---
+git status                      # what's changed?
+git add <file>                  # stage a file
+git add .                       # stage everything
+git commit -m "message"         # save a snapshot
+git push                        # send commits to remote
+git pull                        # fetch + merge from remote
+
+# --- BRANCHING ---
+git branch                      # list branches
+git branch <name>                # create a branch
+git checkout <name>              # switch branch
+git checkout -b <name>           # create + switch in one go
+git merge <name>                 # merge a branch into current
+
+# --- INSPECTING ---
+git log --oneline --graph       # compact commit history
+git diff                        # unstaged changes
+git diff --staged               # staged changes
+
+# --- UNDO / RESCUE ---
+git restore <file>               # discard local changes
+git reset --soft HEAD~1         # undo last commit, keep changes staged
+git stash                       # shelve changes temporarily
+git stash pop                   # bring them back
+```
 
 <br>
 
@@ -142,13 +165,13 @@ Short description — e.g. a custom recon automation script.
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+<a href="https://linkedin.com/in/rajeshkapoordev">
 <img src="https://img.shields.io/badge/LinkedIn-0A0E27?style=for-the-badge&logo=linkedin&logoColor=00FFF7"/>
 </a>
 <a href="https://twitter.com/YOUR-HANDLE">
 <img src="https://img.shields.io/badge/Twitter-0A0E27?style=for-the-badge&logo=x&logoColor=00FFF7"/>
 </a>
-<a href="mailto:youremail@example.com">
+<a href="mailto:kapoor.rajesh5536@gmail.com">
 <img src="https://img.shields.io/badge/Email-0A0E27?style=for-the-badge&logo=gmail&logoColor=00FFF7"/>
 </a>
 <a href="https://tryhackme.com/p/YOUR-THM">
@@ -164,7 +187,7 @@ Short description — e.g. a custom recon automation script.
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=PROFILE%20VIEWS&color=00FFF7&style=for-the-badge&labelColor=0A0E27"/>
+<img src="https://komarev.com/ghpvc/?username=rajesh87521&label=PROFILE%20VIEWS&color=00FFF7&style=for-the-badge&labelColor=0A0E27"/>
 
 <br><br>
 
